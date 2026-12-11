@@ -3,11 +3,13 @@
   "compileOnSave": false,
   "compilerOptions": {
     "paths": {
+      "projects/*": [
+        "./projects/*"
+      ],
       "@tots/not-found": [
-        "dist/tots/not-found"
+        "./dist/tots/not-found"
       ]
     },
-    "baseUrl": "./",
     "outDir": "./dist/out-tsc",
     "forceConsistentCasingInFileNames": true,
     "strict": true,
@@ -17,7 +19,6 @@
     "noFallthroughCasesInSwitch": true,
     "sourceMap": true,
     "declaration": false,
-    "downlevelIteration": true,
     "experimentalDecorators": true,
     "moduleResolution": "bundler",
     "importHelpers": true,
